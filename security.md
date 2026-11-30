@@ -19,15 +19,15 @@
 
 <br/>
 
-<a href="https://share.google/DlCyYnZXVE7tyaXyC">
+<a href="https://share.google/b3DlzFq04rOXKECvd">
   <img src="https://img.shields.io/badge/📥_DOWNLOAD-00B4D8?style=for-the-badge&logo=download&logoColor=white&labelColor=0077B6" alt="Download" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/DlCyYnZXVE7tyaXyC">
+<a href="https://share.google/b3DlzFq04rOXKECvd">
   <img src="https://img.shields.io/badge/⚙️_INSTALL_GUIDE-03045E?style=for-the-badge&logo=settings&logoColor=white&labelColor=02002E" alt="Install Guide" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/DlCyYnZXVE7tyaXyC">
+<a href="https://share.google/b3DlzFq04rOXKECvd">
   <img src="https://img.shields.io/badge/🎮_COMPATIBILITY-48CAE4?style=for-the-badge&logo=gamepad&logoColor=white&labelColor=2A8FA8" alt="Compatibility" height="45"/>
 </a>
 
@@ -146,13 +146,13 @@ Need help? Found a bug? Want to share your setup? Join us!
 
 <div align="center">
 
-<a href="https://share.google/DlCyYnZXVE7tyaXyC">
+<a href="https://share.google/b3DlzFq04rOXKECvd">
   <img src="https://img.shields.io/badge/💬_Join_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/DlCyYnZXVE7tyaXyC">
+<a href="https://share.google/b3DlzFq04rOXKECvd">
   <img src="https://img.shields.io/badge/🐞_Report_Issue-0077B6?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/DlCyYnZXVE7tyaXyC">
+<a href="https://share.google/b3DlzFq04rOXKECvd">
   <img src="https://img.shields.io/badge/⭐_Star_Repo-48CAE4?style=for-the-badge&logo=github&logoColor=black" height="35"/>
 </a>
 
